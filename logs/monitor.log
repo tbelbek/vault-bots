@@ -1,0 +1,53 @@
+2026-02-15 08:17:32 [INFO] Market monitor started | Output: logs/market_data.csv | Interval: 30s
+2026-02-15 08:17:32 [INFO] Fetching market: btc-updown-5m-1771139700
+2026-02-15 08:17:32 [INFO] HTTP Request: GET https://gamma-api.polymarket.com/markets?slug=btc-updown-5m-1771139700 "HTTP/1.1 200 OK"
+2026-02-15 08:17:32 [INFO] HTTP Request: GET https://clob.polymarket.com/book?token_id=92450749327474931475508605131303593406699913311029007895342532665215906816047 "HTTP/1.1 200 OK"
+2026-02-15 08:17:33 [INFO] HTTP Request: GET https://clob.polymarket.com/book?token_id=72103227329463689064092669188015216275593169420141107768005468502227643627960 "HTTP/1.1 200 OK"
+2026-02-15 08:17:33 [INFO] HTTP Request: GET https://min-api.cryptocompare.com/data/price?fsym=BTC&tsyms=USD "HTTP/1.1 200 OK"
+2026-02-15 08:17:33 [INFO] 📊 btc-updown-5m-1771139700 [-153s→+147s] | UP: 0.0100(94)/0.9900(4) | DOWN: 0.0100(4)/0.9900(94) | Cost: 1.9800 | BTC: $70496.59
+2026-02-15 08:17:33 [INFO] Fetching market: btc-updown-5m-1771140000
+2026-02-15 08:17:33 [INFO] HTTP Request: GET https://gamma-api.polymarket.com/markets?slug=btc-updown-5m-1771140000 "HTTP/1.1 200 OK"
+2026-02-15 08:17:33 [INFO] HTTP Request: GET https://clob.polymarket.com/book?token_id=113124776020040916227298015920708062970389514661088512634088096425995971496205 "HTTP/1.1 200 OK"
+2026-02-15 08:17:33 [INFO] HTTP Request: GET https://clob.polymarket.com/book?token_id=68110233440743333690369698227961231549011940735228942825882089300072131879000 "HTTP/1.1 200 OK"
+2026-02-15 08:17:33 [INFO] HTTP Request: GET https://min-api.cryptocompare.com/data/price?fsym=BTC&tsyms=USD "HTTP/1.1 200 OK"
+2026-02-15 08:17:33 [INFO] 📊 btc-updown-5m-1771140000 [+147s→+447s] | UP: 0.0100(50)/0.9900(49) | DOWN: 0.0100(49)/0.9900(50) | Cost: 1.9800 | BTC: $70506.00
+2026-02-15 08:17:33 [INFO] Fetching market: btc-updown-5m-1771140300
+2026-02-15 08:17:33 [INFO] HTTP Request: GET https://gamma-api.polymarket.com/markets?slug=btc-updown-5m-1771140300 "HTTP/1.1 200 OK"
+2026-02-15 08:17:33 [INFO] HTTP Request: GET https://clob.polymarket.com/book?token_id=19527598952814060113431273796685702343329567327169457596428666032769816457110 "HTTP/1.1 200 OK"
+2026-02-15 08:17:34 [INFO] HTTP Request: GET https://clob.polymarket.com/book?token_id=20863150666100861814803584300824908066363383216868234283848398456662587494156 "HTTP/1.1 200 OK"
+2026-02-15 08:17:34 [INFO] HTTP Request: GET https://min-api.cryptocompare.com/data/price?fsym=BTC&tsyms=USD "HTTP/1.1 200 OK"
+2026-02-15 08:17:34 [INFO] 📊 btc-updown-5m-1771140300 [+446s→+746s] | UP: 0.0100(37)/0.9900(35) | DOWN: 0.0100(35)/0.9900(37) | Cost: 1.9800 | BTC: $70498.11
+2026-02-15 08:17:34 [INFO] Sleeping 30s...
+2026-02-15 08:18:04 [INFO] Fetching market: btc-updown-5m-1771139700
+2026-02-15 08:18:04 [INFO] HTTP Request: GET https://gamma-api.polymarket.com/markets?slug=btc-updown-5m-1771139700 "HTTP/1.1 200 OK"
+2026-02-15 08:18:04 [INFO] HTTP Request: GET https://clob.polymarket.com/book?token_id=92450749327474931475508605131303593406699913311029007895342532665215906816047 "HTTP/1.1 200 OK"
+2026-02-15 08:18:04 [INFO] HTTP Request: GET https://clob.polymarket.com/book?token_id=72103227329463689064092669188015216275593169420141107768005468502227643627960 "HTTP/1.1 200 OK"
+2026-02-15 08:18:04 [INFO] HTTP Request: GET https://min-api.cryptocompare.com/data/price?fsym=BTC&tsyms=USD "HTTP/1.1 200 OK"
+2026-02-15 08:18:04 [INFO] 📊 btc-updown-5m-1771139700 [-184s→+116s] | UP: 0.0100(96)/0.9900(3) | DOWN: 0.0100(3)/0.9900(96) | Cost: 1.9800 | BTC: $70503.80
+2026-02-15 08:18:04 [INFO] Fetching market: btc-updown-5m-1771140000
+2026-02-15 08:18:04 [INFO] HTTP Request: GET https://gamma-api.polymarket.com/markets?slug=btc-updown-5m-1771140000 "HTTP/1.1 200 OK"
+2026-02-15 08:18:04 [INFO] HTTP Request: GET https://clob.polymarket.com/book?token_id=113124776020040916227298015920708062970389514661088512634088096425995971496205 "HTTP/1.1 200 OK"
+2026-02-15 08:18:04 [INFO] HTTP Request: GET https://clob.polymarket.com/book?token_id=68110233440743333690369698227961231549011940735228942825882089300072131879000 "HTTP/1.1 200 OK"
+2026-02-15 08:18:04 [INFO] HTTP Request: GET https://min-api.cryptocompare.com/data/price?fsym=BTC&tsyms=USD "HTTP/1.1 200 OK"
+2026-02-15 08:18:04 [INFO] 📊 btc-updown-5m-1771140000 [+116s→+416s] | UP: 0.0100(50)/0.9900(49) | DOWN: 0.0100(49)/0.9900(50) | Cost: 1.9800 | BTC: $70512.12
+2026-02-15 08:18:04 [INFO] Fetching market: btc-updown-5m-1771140300
+2026-02-15 08:18:04 [INFO] HTTP Request: GET https://gamma-api.polymarket.com/markets?slug=btc-updown-5m-1771140300 "HTTP/1.1 200 OK"
+2026-02-15 08:18:04 [INFO] HTTP Request: GET https://clob.polymarket.com/book?token_id=19527598952814060113431273796685702343329567327169457596428666032769816457110 "HTTP/1.1 200 OK"
+2026-02-15 08:18:05 [INFO] HTTP Request: GET https://clob.polymarket.com/book?token_id=20863150666100861814803584300824908066363383216868234283848398456662587494156 "HTTP/1.1 200 OK"
+2026-02-15 08:18:05 [INFO] HTTP Request: GET https://min-api.cryptocompare.com/data/price?fsym=BTC&tsyms=USD "HTTP/1.1 200 OK"
+2026-02-15 08:18:05 [INFO] 📊 btc-updown-5m-1771140300 [+415s→+715s] | UP: 0.0100(37)/0.9900(35) | DOWN: 0.0100(35)/0.9900(37) | Cost: 1.9800 | BTC: $70513.13
+2026-02-15 08:18:05 [INFO] Sleeping 30s...
+2026-02-15 08:18:35 [INFO] Fetching market: btc-updown-5m-1771139700
+2026-02-15 08:18:35 [INFO] HTTP Request: GET https://gamma-api.polymarket.com/markets?slug=btc-updown-5m-1771139700 "HTTP/1.1 200 OK"
+2026-02-15 08:18:35 [INFO] HTTP Request: GET https://clob.polymarket.com/book?token_id=92450749327474931475508605131303593406699913311029007895342532665215906816047 "HTTP/1.1 200 OK"
+2026-02-15 08:18:35 [INFO] HTTP Request: GET https://clob.polymarket.com/book?token_id=72103227329463689064092669188015216275593169420141107768005468502227643627960 "HTTP/1.1 200 OK"
+2026-02-15 08:18:35 [INFO] HTTP Request: GET https://min-api.cryptocompare.com/data/price?fsym=BTC&tsyms=USD "HTTP/1.1 200 OK"
+2026-02-15 08:18:35 [ERROR] Monitor crashed: unsupported format string passed to NoneType.__format__
+Traceback (most recent call last):
+  File "/home/tughan/clawd/polybot/scripts/market_monitor.py", line 331, in main
+    log_market_snapshot(window, output_csv)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/tughan/clawd/polybot/scripts/market_monitor.py", line 282, in log_market_snapshot
+    f"UP: {up_bid:.4f}({up_bid_depth})/{up_ask:.4f}({up_ask_depth}) | "
+                                       ^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__

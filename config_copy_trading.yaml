@@ -1,0 +1,55 @@
+# Copy trading bot configuration
+# Target wallets: add addresses to copy (research top performers separately)
+POLYMARKET_BASE_URL: https://clob.polymarket.com
+RPC_URL: https://polygon-rpc.com
+
+# Where to fetch target wallet activity: data_api (Polymarket Data API) or polygonscan (Etherscan V2)
+# polygonscan requires POLYGONSCAN_API_KEY or ETHERSCAN_API_KEY in .env
+WALLET_ORDERS_SOURCE: data_api
+# Strict follow: poll and react as fast as possible (use with EXIT_ONLY_WHEN_TARGET_SELLS)
+POLL_INTERVAL_SEC: 0.3
+WALLET_ORDERS_LIMIT: 40
+MAIN_LOOP_SLEEP_SEC: 0.1
+
+TARGET_WALLETS:
+  # - "0x751a2b86cab503496efd325c8344e10159349ea1"
+  # - "0xd0d6053c3c37e727402d84c14069780d360993aa"
+  - "0x88f46b9e5d86b4fb85be55ab0ec4004264b9d4db"
+
+MAX_SHARES: 5
+# Target trade credits to keep when balance allows. When balance is low (e.g. after losses), bot can still open with one position so you can recover
+MIN_TRADE_CREDITS: 5
+# Profit exit: use one. If TAKE_PROFIT_PERCENT > 0 it is used; else MIN_PROFIT_PER_SHARE
+MIN_PROFIT_PER_SHARE: 0.10
+TAKE_PROFIT_PERCENT: 50
+MAX_POSITION_HOLD_TIME: 120
+LOSS_CUTOFF: 0.95
+# Follow target: close when they SELL; do not close on loss/time while their latest on this token is BUY
+CLOSE_WHEN_TARGET_SELLS: true
+# When true: only exit when target has SELL on this token (no take-profit, hold-time, or loss-cutoff). Buy already copies target only
+EXIT_ONLY_WHEN_TARGET_SELLS: true
+# When true: only place copy orders when our limit is at or better than book (likely to fill); skip resting orders
+COPY_ONLY_WHEN_LIKELY_TO_FILL: false
+# Only follow target orders from the last N seconds (skip stale; market slips fast)
+MAX_ORDER_AGE_SEC: 15
+# When true: close when current price >= SELL_NEAR_HIGH_PRICE (lock in profit near peak instead of holding to resolution)
+SELL_NEAR_HIGH: false
+SELL_NEAR_HIGH_PRICE: 0.95
+# When true: close when remaining time until market end < MIN_REMAINING_SEC (exit before resolution)
+EXIT_NEAR_END: false
+MIN_REMAINING_SEC: 30
+# Max total USD in open positions; no new trade if (open exposure + position size) would exceed budget + flexibility
+MAX_TRADE_BUDGET: 40
+MAX_TRADE_BUDGET_FLEXIBILITY: 3
+MAX_LOSS_PER_DAY: 100.0
+MAX_TRADES_PER_DAY: 200
+MAX_CONCURRENT_POSITIONS: 5
+
+# Market filters (backtest-optimized)
+MARKET_BLACKLIST_KEYWORDS: ["elon musk post", "tweets from"]
+MIN_ENTRY_PRICE: 0.10
+# When true: only copy weather/temperature markets
+MARKET_WEATHER_ONLY: false
+
+LOG_LEVEL: INFO
+LOG_FILE: logs/bot.log

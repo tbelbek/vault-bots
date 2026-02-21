@@ -1,0 +1,58 @@
+POLYMARKET LEADERBOARD BACKTEST RESULTS (Auto-updating, Sorted by ROI)
+====================================================================================================
+Updated: 2026-02-17 09:07:36 | Total: 7 traders
+====================================================================================================
+
+1. ROI: 16.7% | Rank 6 | 7zhfr68nhf568jgr346j
+   Wallet: 0xa49b6ea0a604c581f2a9569db42c192b1c487054
+   Total PNL: $33.37 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 49.0%
+   Actual W/L: 45W/6L (8W/0L ongoing) | Win Rate: 86.5%
+   Detailed Log: analyze/leaderboard/backtest_rows_7zhfr68nhf568jgr346j_0xa49b6e_20260217_090555.txt
+
+2. ROI: 12.4% | Rank 18 | 0xf2e346ab
+   Wallet: 0x8278252ebbf354eca8ce316e680a0eaf02859464
+   Total PNL: $24.81 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 57.1%
+   Actual W/L: 20W/8L | Win Rate: 66.7%
+   Market Intervals: Avg 1.3h | Median 1.3h | P90 1.7h | P95 1.7h
+   Detailed Log: analyze/leaderboard/backtest_rows_0xf2e346ab_0x827825_20260217_090628.txt
+
+3. ROI: 9.8% | Rank 46 | yschang003
+   Wallet: 0x87c7a96dac9d9b40e4e71d683bd5d3fb74f9d1b6
+   Total PNL: $19.50 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 62.5%
+   Actual W/L: 58W/1L (1W/0L ongoing) | Win Rate: 98.3%
+   Detailed Log: analyze/leaderboard/backtest_rows_yschang003_0x87c7a9_20260217_090733.txt
+
+4. ROI: 7.1% | Rank 33 | test43test
+   Wallet: 0x15584a79b31feb56e59e49b187f2f11e2a904f75
+   Total PNL: $14.17 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 68.2%
+   Actual W/L: 46W/1L (2W/0L ongoing) | Win Rate: 97.9%
+   Market Intervals: Avg 25.1h | Median 18.9h | P90 36.6h | P95 41.3h
+   Detailed Log: analyze/leaderboard/backtest_rows_test43test_0x15584a_20260217_090707.txt
+
+5. ROI: 7.0% | Rank 45 | Juicyjuicy
+   Wallet: 0x3d351018743303e62a8e094483861043fb013af0
+   Total PNL: $13.96 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 75.0%
+   Actual W/L: 39W/11L | Win Rate: 78.0%
+   Market Intervals: Avg 5.7h | Median 4.0h | P90 11.2h | P95 11.2h
+   Detailed Log: analyze/leaderboard/backtest_rows_Juicyjuicy_0x3d3510_20260217_090732.txt
+
+6. ROI: 5.7% | Rank 37 | cryptotradernpc
+   Wallet: 0xfd8d4130d037d38ba3d1e7e4d89c8f65fe99038b
+   Total PNL: $11.32 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 41.5%
+   Actual W/L: 56W/1L (3W/0L ongoing) | Win Rate: 98.2%
+   Market Intervals: Avg 6.2h | Median 6.2h | P90 7.0h | P95 7.0h
+   Detailed Log: analyze/leaderboard/backtest_rows_cryptotradernpc_0xfd8d41_20260217_090716.txt
+
+7. ROI: 5.5% | Rank 22 | cleaningLady
+   Wallet: 0x77f069c3233901628c89d0e8ea5bb510a2822b1f
+   Total PNL: $11.03 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 70.0%
+   Actual W/L: 60W/0L | Win Rate: 100.0%
+   Detailed Log: analyze/leaderboard/backtest_rows_cleaningLady_0x77f069_20260217_090636.txt
+

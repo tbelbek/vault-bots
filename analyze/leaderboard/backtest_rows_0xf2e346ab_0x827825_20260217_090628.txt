@@ -1,0 +1,88 @@
+Saat                    | username      | token | market_interval | title                                                                    | start_time              | end_time                | market_bacagi | hedge_mi              | position_source | giris_size | giris_fiyat | cikis_price | cikis_profit | market_sonucu              | bet_result | balance    | open_exposure | open_positions | hedged_exposure | hedge_weight_pct | trade_budget | effective_cap | is_skipped | total_pnl
+------------------------+---------------+-------+-----------------+--------------------------------------------------------------------------+-------------------------+-------------------------+---------------+-----------------------+-----------------+------------+-------------+-------------+--------------+----------------------------+------------+------------+---------------+----------------+-----------------+------------------+--------------+---------------+------------+----------
+2026-02-10 12:32:59 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 12°C on February 10?           | 2026-02-09 23:00:00 UTC | 2026-02-10 00:00:00 UTC | Yes           | no                    | closed          | 3          | 0.546667    | 1           | 2.318046     | Yes                        | WON        |            |               |                |                 |                  | 63           | 63            | no         | 0        
+2026-02-10 12:33:41 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 11°C on February 10?           | 2026-02-09 23:00:00 UTC | 2026-02-10 00:00:00 UTC | No            | no                    | closed          | 3          | 0.562673    | 1           | 2.16506      | No                         | WON        |            |               |                |                 |                  | 63           | 63            | no         | 2.318046 
+2026-02-10 21:20:23 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 11°C on February 11?           | 2026-02-10 23:00:00 UTC | 2026-02-11 00:00:00 UTC | No            | no                    | closed          | 3          | 0.88        | 1           | 0.280909     | No                         | WON        |            |               |                |                 |                  | 63           | 63            | no         | 4.483105 
+2026-02-12 03:10:23 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 11°C on February 12?           | 2026-02-11 23:00:00 UTC | 2026-02-12 00:00:00 UTC | Yes           | yes                   | closed          | 3          | 0.144481    | 1           | 17.288696    | Yes                        | WON        |            |               |                |                 |                  | 63           | 63            | no         | 4.764014 
+2026-02-12 03:10:37 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 9°C on February 12?            | 2026-02-11 23:00:00 UTC | 2026-02-12 00:00:00 UTC | No            | no                    | closed          | 3          | 0.788683    | 1           | 0.667733     | No                         | WON        |            |               |                |                 |                  | 69           | 69            | no         | 22.052711
+2026-02-12 03:59:59 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 12°C or higher on February 12? | 2026-02-11 22:00:00 UTC | 2026-02-11 23:00:00 UTC | Yes           | no                    | open            | 3          | 0.02        | 0           | -3.06        | No                         | LOST       |            |               |                |                 |                  | 69           | 69            | no         | 22.720444
+2026-02-12 04:41:35 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 10°C on February 12?           | 2026-02-11 22:00:00 UTC | 2026-02-11 23:00:00 UTC | Yes           | no                    | open            | 3          | 0.51        | 0           | -3.06        | No                         | LOST       |            |               |                |                 |                  | 69           | 69            | no         | 19.660444
+2026-02-12 11:58:37 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 11°C on February 12?           | 2026-02-11 22:00:00 UTC | 2026-02-11 23:00:00 UTC | No            | yes (2nd leg skipped) | open            |            | 0.6823      | 0           |              | Yes                        | LOST       | 216.600444 | 0             | 0              |                 |                  | 66           | 66            | yes        | 16.600444
+2026-02-12 22:39:01 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 7°C on February 13?            | 2026-02-12 23:00:00 UTC | 2026-02-13 00:00:00 UTC | No            | no                    | closed          | 3          | 0.84198     | 1           | 0.431769     | No                         | WON        |            |               |                |                 |                  | 66           | 66            | no         | 16.600444
+2026-02-12 22:39:23 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 6°C on February 13?            | 2026-02-12 23:00:00 UTC | 2026-02-13 00:00:00 UTC | No            | no                    | closed          | 3          | 0.97425     | 1           | -0.042294    | No                         | WON        |            |               |                |                 |                  | 63           | 66            | no         | 16.600444
+2026-02-12 22:39:37 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 5°C on February 13?            | 2026-02-12 23:00:00 UTC | 2026-02-13 00:00:00 UTC | No            | no                    | closed          | 3          | 0.998       | 1           | -0.114108    | No                         | WON        |            |               |                |                 |                  | 57           | 63            | no         | 16.600444
+2026-02-12 23:43:15 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 9°C or higher on February 13?  | 2026-02-12 22:00:00 UTC | 2026-02-12 23:00:00 UTC | Yes           | no                    | open            | 3          | 0.1833      | 0           | -3.06        | No                         | LOST       |            |               |                |                 |                  | 51           | 60            | no         | 16.600444
+2026-02-12 23:46:55 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 8°C on February 13?            | 2026-02-12 23:00:00 UTC | 2026-02-13 00:00:00 UTC | No            | yes                   | closed          | 3          | 0.416       | 0           | -3.06        | Yes                        | LOST       |            |               |                |                 |                  | 51           | 60            | no         | 13.540444
+2026-02-13 22:57:01 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 5°C on February 14?            | 2026-02-13 23:00:00 UTC | 2026-02-14 00:00:00 UTC | No            | no                    | closed          | 3          | 0.816432    | 1           | 0.541035     | No                         | WON        |            |               |                |                 |                  | 66           | 66            | no         | 10.755811
+2026-02-14 13:52:37 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 7°C on February 14?            | 2026-02-13 22:00:00 UTC | 2026-02-13 23:00:00 UTC | Yes           | no                    | open            | 3          | 0.1445      | 0           | -3.06        | No                         | LOST       |            |               |                |                 |                  | 66           | 66            | no         | 11.296846
+2026-02-14 14:03:01 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 6°C on February 14?            | 2026-02-13 23:00:00 UTC | 2026-02-14 00:00:00 UTC | Yes           | no                    | closed          | 3          | 0.907449    | 1           | 0.179851     | Yes                        | WON        |            |               |                |                 |                  | 63           | 63            | no         | 8.236846 
+2026-02-14 22:20:55 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 7°C on February 15?            | 2026-02-14 23:00:00 UTC | 2026-02-15 00:00:00 UTC | No            | no                    | closed          | 3          | 0.925237    | 1           | 0.117564     | No                         | WON        |            |               |                |                 |                  | 63           | 63            | no         | 8.416697 
+2026-02-14 22:21:07 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 8°C on February 15?            | 2026-02-14 23:00:00 UTC | 2026-02-15 00:00:00 UTC | No            | no                    | closed          | 3          | 0.671154    | 1           | 1.320515     | No                         | WON        |            |               |                |                 |                  | 60           | 63            | no         | 8.416697 
+2026-02-14 22:22:39 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 9°C on February 15?            | 2026-02-14 23:00:00 UTC | 2026-02-15 00:00:00 UTC | Yes           | no                    | closed          | 3          | 0.43823     | 1           | 3.648806     | Yes                        | WON        |            |               |                |                 |                  | 54           | 60            | no         | 8.416697 
+2026-02-14 22:22:47 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 10°C on February 15?           | 2026-02-14 22:00:00 UTC | 2026-02-14 23:00:00 UTC | Yes           | no                    | open            | 3          | 0.1697      | 0           | -3.06        | No                         | LOST       |            |               |                |                 |                  | 51           | 60            | no         | 8.416697 
+2026-02-15 11:36:57 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 6°C on February 15?            | 2026-02-14 23:00:00 UTC | 2026-02-15 00:00:00 UTC | No            | no                    | closed          | 3          | 0.986       | 1           | -0.078256    | No                         | WON        |            |               |                |                 |                  | 66           | 66            | no         | 10.443582
+2026-02-16 00:27:01 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 8°C on February 16?            | 2026-02-15 23:00:00 UTC | 2026-02-16 00:00:00 UTC | No            | no                    | closed          | 3          | 0.871235    | 1           | 0.31452      | No                         | WON        |            |               |                |                 |                  | 66           | 66            | no         | 10.365327
+2026-02-16 00:27:35 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 10°C on February 16?           | 2026-02-15 23:00:00 UTC | 2026-02-16 00:00:00 UTC | Yes           | no                    | closed          | 3          | 0.38099     | 1           | 4.656738     | Yes                        | WON        |            |               |                |                 |                  | 66           | 66            | no         | 10.679847
+2026-02-16 00:28:27 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 7°C on February 16?            | 2026-02-15 23:00:00 UTC | 2026-02-16 00:00:00 UTC | No            | no                    | closed          | 3          | 0.99129     | 1           | -0.094168    | No                         | WON        |            |               |                |                 |                  | 66           | 66            | no         | 15.336585
+2026-02-16 13:11:43 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 9°C on February 16?            | 2026-02-15 23:00:00 UTC | 2026-02-16 00:00:00 UTC | No            | no                    | closed          | 3          | 0.229088    | 1           | 9.773496     | No                         | WON        |            |               |                |                 |                  | 66           | 66            | no         | 15.242417
+2026-02-16 16:22:31 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 6°C on February 17?            | 2026-02-16 22:00:00 UTC | 2026-02-16 23:00:00 UTC | No            | no                    | open            | 3          | 0.8104      | 1           | 0.567838     | No                         | WON        |            |               |                |                 |                  | 69           | 69            | no         | 25.015913
+2026-02-17 01:16:23 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 7°C on February 17?            | 2026-02-16 22:00:00 UTC | 2026-02-16 23:00:00 UTC | Yes           | no                    | open            | 3          | 0.64        | 0.805       | 0.637969     | Unresolved (curPrice=0.81) | WIN(OPEN)  |            |               |                |                 |                  | 69           | 69            | no         | 25.583752
+2026-02-17 01:16:31 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 8°C on February 17?            | 2026-02-16 22:00:00 UTC | 2026-02-16 23:00:00 UTC | Yes           | no                    | open            | 3          | 0.2796      | 0.165       | -1.325021    | Unresolved (curPrice=0.17) | LOSS(OPEN) |            |               |                |                 |                  | 69           | 69            | no         | 26.22172 
+2026-02-17 01:17:23 UTC | 0x8278252e... | Will  | 60m             | Will the highest temperature in London be 9°C on February 17?            | 2026-02-16 22:00:00 UTC | 2026-02-16 23:00:00 UTC | No            | no                    | open            | 3          | 0.9654      | 0.976       | -0.087719    | Unresolved (curPrice=0.98) | WIN(OPEN)  |            |               |                |                 |                  | 69           | 69            | no         | 24.896699
+
+================================================================================
+BACKTEST SUMMARY
+================================================================================
+
+--- Configuration ---
+Position size:       $3.00
+Min copy threshold:  $2.00
+Max concurrent:      16
+Max per token/side:  1
+Fee rate:            2.0000%
+Initial budget cap:  $63.00
+Final budget cap:    $69.00
+
+--- Position Execution ---
+Total rows seen:     29
+  From closed API:   19
+  From open API:     10
+Entries copied:      28
+Entries skipped:     1
+Positions closed:    28
+Expired (open loss): 0
+Still open:          0
+Avg position size:   $3.00
+
+--- Hedging Analysis ---
+Hedged markets:      86
+Positions on hedged: 2 (7.1% of entries)
+Avg hedge weight:    4.5% of portfolio
+Max hedge weight:    100.0% of portfolio
+Skip 2nd hedge leg:  ENABLED (skipped 1 positions)
+Hedge leg size ratio: 0.5 (2nd leg = pos_size * ratio)
+
+--- Financial Results ---
+Start balance:       $200.00
+End balance:         $224.81
+Total PnL:           $+24.81
+Return on capital:   +12.40%
+Win rate:            57.1% (16W/12L)
+
+--- Skip Reasons ---
+  skipped_second_hedge_leg: 1
+
+====================================================================================================
+BACKTEST SUMMARY
+====================================================================================================
+Trader: 0xf2e346ab
+Wallet: 0x8278252ebbf354eca8ce316e680a0eaf02859464
+Period: 7 days
+Starting Balance: $200.00
+
+Results:
+  ROI: 12.40%
+  Total PnL: $24.81
+  Final Balance: $0.00
+  Positions Followed: 0
+  Backtest Win Rate: 57.1%

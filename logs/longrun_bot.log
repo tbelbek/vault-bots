@@ -1,0 +1,21 @@
+2026-02-17 10:05:20,305 - INFO - Initializing Copy Trading Bot
+2026-02-17 10:05:20,434 - INFO - Connected to Polymarket
+2026-02-17 10:05:20,434 - INFO - Wallet orders source: data_api
+2026-02-17 10:05:20,434 - INFO - All modules initialized
+2026-02-17 10:05:20,434 - INFO - Starting Copy Trading Bot | Wallets: 1 | Max shares per bet: 5
+2026-02-17 10:05:20,435 - INFO - Starting order monitor for 1 wallets
+2026-02-17 10:05:20,435 - INFO - Order event monitor started
+2026-02-17 10:05:25,392 - INFO - METRICS | Trades: 0 | Open: 0 | P&L: $+0.00 | Balance: $0.72
+2026-02-17 10:05:30,482 - INFO - METRICS | Trades: 0 | Open: 0 | P&L: $+0.00 | Balance: $0.72
+2026-02-17 10:05:35,563 - INFO - METRICS | Trades: 0 | Open: 0 | P&L: $+0.00 | Balance: $0.72
+2026-02-17 10:05:40,651 - INFO - METRICS | Trades: 0 | Open: 0 | P&L: $+0.00 | Balance: $0.72
+2026-02-17 10:05:45,732 - INFO - METRICS | Trades: 0 | Open: 0 | P&L: $+0.00 | Balance: $0.72
+2026-02-17 10:05:50,804 - INFO - METRICS | Trades: 0 | Open: 0 | P&L: $+0.00 | Balance: $0.72
+2026-02-17 10:05:55,870 - INFO - METRICS | Trades: 0 | Open: 0 | P&L: $+0.00 | Balance: $0.72
+2026-02-17 10:06:00,955 - INFO - METRICS | Trades: 0 | Open: 0 | P&L: $+0.00 | Balance: $0.72
+2026-02-17 10:06:06,029 - INFO - METRICS | Trades: 0 | Open: 0 | P&L: $+0.00 | Balance: $0.72
+2026-02-17 10:06:11,142 - INFO - METRICS | Trades: 0 | Open: 0 | P&L: $+0.00 | Balance: $0.72
+2026-02-17 10:06:16,222 - INFO - METRICS | Trades: 0 | Open: 0 | P&L: $+0.00 | Balance: $0.72
+2026-02-17 10:06:21,334 - INFO - METRICS | Trades: 0 | Open: 0 | P&L: $+0.00 | Balance: $0.72
+2026-02-17 10:06:26,419 - INFO - METRICS | Trades: 0 | Open: 0 | P&L: $+0.00 | Balance: $0.72
+2026-02-17 10:06:31,498 - INFO - METRICS | Trades: 0 | Open: 0 | P&L: $+0.00 | Balance: $0.72

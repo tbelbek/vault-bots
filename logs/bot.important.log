@@ -1,0 +1,14 @@
+2026-02-17 09:59:48,695 - ERROR - Failed to copy order: PolyApiException[status_code=400, error_message={'error': 'not enough balance / allowance'}]
+2026-02-17 10:01:33,025 - ERROR - Failed to get orders for 0x88f46b9e5d86b4fb85be55ab0ec4004264b9d4db: [Errno -5] No address associated with hostname
+2026-02-17 10:01:45,388 - ERROR - Failed to get orders for 0x88f46b9e5d86b4fb85be55ab0ec4004264b9d4db: [Errno -5] No address associated with hostname
+2026-02-17 10:01:46,551 - ERROR - Failed to get orders for 0x88f46b9e5d86b4fb85be55ab0ec4004264b9d4db: [Errno -3] Temporary failure in name resolution
+2026-02-17 10:02:02,250 - ERROR - Failed to get orders for 0x88f46b9e5d86b4fb85be55ab0ec4004264b9d4db: [Errno -5] No address associated with hostname
+2026-02-17 10:02:04,684 - ERROR - Failed to get orders for 0x88f46b9e5d86b4fb85be55ab0ec4004264b9d4db: [Errno -3] Temporary failure in name resolution
+2026-02-17 10:02:07,438 - ERROR - Failed to update price for 0x68d086471599963c7368a2289852db18c565e90ce5f34fa862efc4454af08ac3: PolyApiException[status_code=None, error_message=Request exception!]
+2026-02-17 10:02:10,058 - ERROR - Failed to get orders for 0x88f46b9e5d86b4fb85be55ab0ec4004264b9d4db: [Errno -5] No address associated with hostname
+2026-02-17 10:02:52,729 - ERROR - Failed to get orders for 0x88f46b9e5d86b4fb85be55ab0ec4004264b9d4db: [Errno -5] No address associated with hostname
+2026-02-17 10:03:07,342 - ERROR - Failed to get orders for 0x88f46b9e5d86b4fb85be55ab0ec4004264b9d4db: [Errno -5] No address associated with hostname
+2026-02-17 10:04:02,504 - ERROR - Failed to get orders for 0x88f46b9e5d86b4fb85be55ab0ec4004264b9d4db: [Errno -5] No address associated with hostname
+2026-02-17 10:04:08,258 - ERROR - Failed to get orders for 0x88f46b9e5d86b4fb85be55ab0ec4004264b9d4db: [Errno -3] Temporary failure in name resolution
+2026-02-17 10:05:02,990 - ERROR - Failed to get orders for 0x88f46b9e5d86b4fb85be55ab0ec4004264b9d4db: [Errno -5] No address associated with hostname
+2026-02-17 10:05:07,500 - ERROR - Failed to get balance: PolyApiException[status_code=None, error_message=Request exception!]

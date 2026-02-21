@@ -1,0 +1,1420 @@
+POLYMARKET LEADERBOARD BACKTEST RESULTS (Auto-updating, Sorted by ROI)
+====================================================================================================
+Updated: 2026-02-11 13:23:22 | Total: 201 traders
+====================================================================================================
+
+1. ROI: 120.6% | Rank 3 | RetamzZ
+   Wallet: 0x19f19dd8ee1f7e5f6ec666987e2963a65971a9c6
+   Total PNL: $241.23 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 80.0%
+   Actual W/L: 30W/5L | Win Rate: 85.7%
+   Detailed Log: backtest_rows_RetamzZ_0x19f19d_20260211_124304.txt
+
+2. ROI: 106.9% | Rank 85 | ..Il1lI1lI.iI1lIl..1IilI1LlI..1iI1lI1llI..
+   Wallet: 0x9ef17e8295bce238a225dc6e55873bf060bda807
+   Total PNL: $213.86 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 64.4%
+   Actual W/L: 58W/2L | Win Rate: 96.7%
+   Detailed Log: backtest_rows___Il1lI1lI_iI1lIl__1IilI1LlI__1iI1lI1llI___0x9ef17e_20260211_125242.txt
+
+3. ROI: 4.7% | Rank 96 | ulicessintnh
+   Wallet: 0x3142948b5d7982bfbbfdf8543ea9d66b9156d197
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_ulicessintnh_0x314294_20260211_125411.txt
+
+4. ROI: 4.7% | Rank 107 | mozellnolan
+   Wallet: 0xf97de8a7b0d2343ee8dee0f67171261f23126089
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_mozellnolan_0xf97de8_20260211_125514.txt
+
+5. ROI: 4.7% | Rank 134 | shainafugiteiu
+   Wallet: 0x7a5e176a75553148ab6521706c949d43cb669a02
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_shainafugiteiu_0x7a5e17_20260211_125910.txt
+
+6. ROI: 4.7% | Rank 135 | normaeos
+   Wallet: 0x7c3051c8e041ef2e8a02631879ea62caa087b35e
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_normaeos_0x7c3051_20260211_125916.txt
+
+7. ROI: 4.7% | Rank 140 | saveee
+   Wallet: 0xad8e7b5f2f13d6420e3946ec4ce38404912462e9
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_saveee_0xad8e7b_20260211_125953.txt
+
+8. ROI: 4.7% | Rank 142 | bcr
+   Wallet: 0xd76094be7f71ac9eb90dc363fb540a2ff3cb65d5
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_bcr_0xd76094_20260211_130024.txt
+
+9. ROI: 4.7% | Rank 145 | rinio
+   Wallet: 0xfe9e4156a2f739c4968457a267603f5ac7a10f4d
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_rinio_0xfe9e41_20260211_130050.txt
+
+10. ROI: 4.7% | Rank 147 | cryptod
+   Wallet: 0xa428e61587a084c07c08ec4b3fb23f1a5afe5f09
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_cryptod_0xa428e6_20260211_130102.txt
+
+11. ROI: 4.7% | Rank 149 | maudiecorru
+   Wallet: 0x2a95a4b7a7497428e67a03ef869324ebc1094515
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_maudiecorru_0x2a95a4_20260211_130110.txt
+
+12. ROI: 4.7% | Rank 152 | vickylind
+   Wallet: 0xf3dda20cfb5df37a3b399621640abdaa6f3653c1
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_vickylind_0xf3dda2_20260211_130126.txt
+
+13. ROI: 4.7% | Rank 153 | EuniceHarris
+   Wallet: 0x69ca3075064da453155c0ccbfa76638a7c214620
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_EuniceHarris_0x69ca30_20260211_130131.txt
+
+14. ROI: 4.7% | Rank 154 | Damondg
+   Wallet: 0x89a3797b0bdeed42d056bdcedabbf847da1550e5
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_Damondg_0x89a379_20260211_130136.txt
+
+15. ROI: 4.7% | Rank 157 | anseldolord
+   Wallet: 0x9fce89f18534b1ca6f2ea359f32bf87e13ef95c5
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_anseldolord_0x9fce89_20260211_130152.txt
+
+16. ROI: 4.7% | Rank 159 | CelestialCiphy
+   Wallet: 0x2a0ea8b1a450a10d9e9783db5a6a496e5f013565
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_CelestialCiphy_0x2a0ea8_20260211_130202.txt
+
+17. ROI: 4.7% | Rank 164 | carefulbadger
+   Wallet: 0xc52ca4b7c4f225525b2e399a5453cfc3727e9223
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_carefulbadger_0xc52ca4_20260211_130222.txt
+
+18. ROI: 4.7% | Rank 165 | shanela
+   Wallet: 0xf9ac122d4a841f255c44f39fc4fc7e2f2938960d
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_shanela_0xf9ac12_20260211_130226.txt
+
+19. ROI: 4.7% | Rank 166 | damonomnis
+   Wallet: 0xf17c74a4452d8a5d225759438c70f08a86c06ba5
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_damonomnis_0xf17c74_20260211_130233.txt
+
+20. ROI: 4.7% | Rank 167 | ginaprohaska
+   Wallet: 0x8fec542fa6ffdf130b01e3d6f64e09810adfac8b
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_ginaprohaska_0x8fec54_20260211_130238.txt
+
+21. ROI: 4.7% | Rank 168 | dahliatemp
+   Wallet: 0xcb244709e41da2542ca2643a0bad9f3b94cb68bf
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_dahliatemp_0xcb2447_20260211_130245.txt
+
+22. ROI: 4.7% | Rank 169 | eg0pq
+   Wallet: 0x0dbb837d096f6f0afa202c9bbdf2069784a39693
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_eg0pq_0x0dbb83_20260211_130251.txt
+
+23. ROI: 4.7% | Rank 170 | gudrungradyn
+   Wallet: 0xbbd2a37d192d92f984d480f662beb246b81e7579
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_gudrungradyn_0xbbd2a3_20260211_130257.txt
+
+24. ROI: 4.7% | Rank 171 | sherard
+   Wallet: 0x41b16cf99960f65cc950ecac31211930c0b02b37
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_sherard_0x41b16c_20260211_130303.txt
+
+25. ROI: 4.7% | Rank 172 | Bessdsgf
+   Wallet: 0xd1843d30fbd58228ac3ba6c39b2ae9fe44aac3b5
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 3W/0L | Win Rate: 100.0%
+   Market Intervals: Avg 561.5h | Median 561.5h | P90 561.5h | P95 561.5h
+   Detailed Log: backtest_rows_Bessdsgf_0xd1843d_20260211_130309.txt
+
+26. ROI: 4.7% | Rank 174 | meggieseng
+   Wallet: 0x8ccd45e6b5f24586c69a45a73d0d8aa9be9ac914
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_meggieseng_0x8ccd45_20260211_130322.txt
+
+27. ROI: 4.7% | Rank 175 | StreamSavvy73
+   Wallet: 0x0999e92268169586a61fabe3289732fa7856f9a1
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_StreamSavvy73_0x0999e9_20260211_130326.txt
+
+28. ROI: 4.7% | Rank 176 | AuroraAurora
+   Wallet: 0x0fba35846174d7c9cf5f88dc0b7f03ed43ea7174
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_AuroraAurora_0x0fba35_20260211_130333.txt
+
+29. ROI: 4.7% | Rank 177 | DreamyDream
+   Wallet: 0x77f9113d90de262b9a1b11f4728832b9fd607139
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_DreamyDream_0x77f911_20260211_130339.txt
+
+30. ROI: 4.7% | Rank 178 | londoncon
+   Wallet: 0x02932ee641e4d3caa21b57259969f48fe25535bd
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_londoncon_0x02932e_20260211_130345.txt
+
+31. ROI: 4.7% | Rank 179 | nehacupidi
+   Wallet: 0x3ef8fda266babd6cabaf9909e6ff72f8d8f69183
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_nehacupidi_0x3ef8fd_20260211_130352.txt
+
+32. ROI: 4.7% | Rank 183 | tju
+   Wallet: 0x549cbdc4366cac953543b0fe0c4ab5fb131a8bce
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_tju_0x549cbd_20260211_130415.txt
+
+33. ROI: 4.7% | Rank 189 | TweetTrendsetter68
+   Wallet: 0x2697d07b853c02bbeef9a054ae2365def6a4257c
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_TweetTrendsetter68_0x2697d0_20260211_130441.txt
+
+34. ROI: 4.7% | Rank 191 | aufhu
+   Wallet: 0xb4d6e1031a00f5092aabd9afa538eeb63b33cbd8
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_aufhu_0xb4d6e1_20260211_130451.txt
+
+35. ROI: 4.7% | Rank 194 | marjorief
+   Wallet: 0x5bab04896ec993ff81a0f022d83be0158db3c1e9
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_marjorief_0x5bab04_20260211_130507.txt
+
+36. ROI: 4.7% | Rank 194 | zolaincid
+   Wallet: 0x5f07bb3e2e4ac533d524707524730bd4bd03e15d
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_zolaincid_0x5f07bb_20260211_130512.txt
+
+37. ROI: 4.7% | Rank 194 | NeptuneNestlex
+   Wallet: 0xe96bd58b246d12431bd49240e393f34f50095091
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_NeptuneNestlex_0xe96bd5_20260211_130517.txt
+
+38. ROI: 4.7% | Rank 197 | rogeliovo
+   Wallet: 0xab19f8d9dd04ebd0c219d5a27cf03efa06569ed4
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_rogeliovo_0xab19f8_20260211_130522.txt
+
+39. ROI: 4.7% | Rank 197 | sfsdfs
+   Wallet: 0xf41a37916c007df6a2026ea348feff380d779434
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_sfsdfs_0xf41a37_20260211_130528.txt
+
+40. ROI: 4.7% | Rank 200 | TrendyTiger21
+   Wallet: 0xe93fe553d1f189c10e612431104c07c866f61066
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_TrendyTiger21_0xe93fe5_20260211_130537.txt
+
+41. ROI: 4.7% | Rank 204 | trgtfgb
+   Wallet: 0x1eddefe25677495546fe638b8ee13aa6a61df380
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_trgtfgb_0x1eddef_20260211_130555.txt
+
+42. ROI: 4.7% | Rank 206 | rhodam
+   Wallet: 0x632b002e0a90c151adb40d50dc846fbfb6827d43
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_rhodam_0x632b00_20260211_130603.txt
+
+43. ROI: 4.7% | Rank 208 | brisanader
+   Wallet: 0x99b74ac550f26c9f2d25eda1b72a0fe219914a72
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_brisanader_0x99b74a_20260211_130612.txt
+
+44. ROI: 4.7% | Rank 213 | xyb
+   Wallet: 0x5b80cd4dcf285dea60b6bdd8241ac45375022ac3
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_xyb_0x5b80cd_20260211_130642.txt
+
+45. ROI: 4.7% | Rank 218 | wealthy4
+   Wallet: 0x4d762899c4b3b68294c37ee0120ada0fabec7d1e
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_wealthy4_0x4d7628_20260211_130729.txt
+
+46. ROI: 4.7% | Rank 220 | OceanicOverture
+   Wallet: 0xdebfc449ec91df8b29bdaa0508e52909548738f9
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_OceanicOverture_0xdebfc4_20260211_130739.txt
+
+47. ROI: 4.7% | Rank 221 | 9661318
+   Wallet: 0x6b993bad32b6ac32ec350ec6376dd0611106e9eb
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_9661318_0x6b993b_20260211_130743.txt
+
+48. ROI: 4.7% | Rank 223 | ozx
+   Wallet: 0x58011cd04ae1ab50bdfd0cf796d793cd43335f24
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_ozx_0x58011c_20260211_130751.txt
+
+49. ROI: 4.7% | Rank 224 | karsonbaum
+   Wallet: 0xfd551c4756a41da269b1997a84cce658147f72f5
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_karsonbaum_0xfd551c_20260211_130755.txt
+
+50. ROI: 4.7% | Rank 225 | Henrietta7
+   Wallet: 0x79ce7de9604303c41c7a345fc3c6ab5c67030931
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_Henrietta7_0x79ce7d_20260211_130800.txt
+
+51. ROI: 4.7% | Rank 226 | 0x85012F087B415f3Ec7B042b18137C08eef9c404E-1770304039293
+   Wallet: 0x85012f087b415f3ec7b042b18137c08eef9c404e
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_0x85012F087B415f3Ec7B042b18137C08eef9c404E-1770304039293_0x85012f_20260211_130805.txt
+
+52. ROI: 4.7% | Rank 228 | qpnai
+   Wallet: 0x026e29d13c8c788e0b51fdc378c6588844f7e4fc
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 3W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_qpnai_0x026e29_20260211_130816.txt
+
+53. ROI: 4.7% | Rank 230 | sylvaniust
+   Wallet: 0xd948f6e3d79fd617e4feb1d9f370053e478211b8
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_sylvaniust_0xd948f6_20260211_130828.txt
+
+54. ROI: 4.7% | Rank 231 | jaleelexmv
+   Wallet: 0xd7328271aefe731d171cc7b0f48972e4858622ec
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_jaleelexmv_0xd73282_20260211_130832.txt
+
+55. ROI: 4.7% | Rank 234 | noblewilkin
+   Wallet: 0x6528dc2744bd5ec0a422c6e27369cf4be2b62498
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_noblewilkin_0x6528dc_20260211_130848.txt
+
+56. ROI: 4.7% | Rank 235 | aiyanaquie
+   Wallet: 0xb1f9e324555b53fa5edf00752a7c0a8c09eed8e7
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_aiyanaquie_0xb1f9e3_20260211_130854.txt
+
+57. ROI: 4.7% | Rank 237 | alaniskunz
+   Wallet: 0x75d3168583b077bacc048529ef118e103488cd96
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_alaniskunz_0x75d316_20260211_130906.txt
+
+58. ROI: 4.7% | Rank 240 | BitB
+   Wallet: 0xbbccbfb6823bee0de70311016f34b3ae1bf8da42
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_BitB_0xbbccbf_20260211_130920.txt
+
+59. ROI: 4.7% | Rank 242 | Lightd
+   Wallet: 0x5b11551fdf7f843ff194024bfbe8487789e6a15e
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_Lightd_0x5b1155_20260211_130929.txt
+
+60. ROI: 4.7% | Rank 243 | carleemert
+   Wallet: 0xfc4f26944cf67d8d560bf85262e656892617b610
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_carleemert_0xfc4f26_20260211_130933.txt
+
+61. ROI: 4.7% | Rank 244 | verdarepe
+   Wallet: 0xbd11eac57f448e8d4d353b3adb1b66dbb975fe43
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_verdarepe_0xbd11ea_20260211_130939.txt
+
+62. ROI: 4.7% | Rank 245 | kristysc
+   Wallet: 0xa46f780fc5e4984675c013f057e6e6c5e512e7f7
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_kristysc_0xa46f78_20260211_130944.txt
+
+63. ROI: 4.7% | Rank 248 | madalyndi
+   Wallet: 0x32656e898edc686fc05d4f5213d930d150a2abfd
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_madalyndi_0x32656e_20260211_130955.txt
+
+64. ROI: 4.7% | Rank 249 | BrightZzzz
+   Wallet: 0x1f9294b25fa473c593c844fa5ed49e6f35274f52
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_BrightZzzz_0x1f9294_20260211_130959.txt
+
+65. ROI: 4.7% | Rank 249 | uhpy
+   Wallet: 0x39b2867b9d12cc5fcf10274b17dbd72bf2fb8dd0
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_uhpy_0x39b286_20260211_131004.txt
+
+66. ROI: 4.7% | Rank 252 | hollie
+   Wallet: 0x6efaafd3cd3cded9d2fa1b591f7c0770215d42ec
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_hollie_0x6efaaf_20260211_131016.txt
+
+67. ROI: 4.7% | Rank 253 | Bridget05
+   Wallet: 0x6c1480d429354308b3d611436b89622f537df197
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_Bridget05_0x6c1480_20260211_131019.txt
+
+68. ROI: 4.7% | Rank 255 | MysticalMystical
+   Wallet: 0x6aafc912c387419e34aa8557422d1d0b42e8a9ff
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_MysticalMystical_0x6aafc9_20260211_131029.txt
+
+69. ROI: 4.7% | Rank 258 | cmian
+   Wallet: 0x9542156b9fe1a930e2810ec101e4e99f6d2fc06f
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_cmian_0x954215_20260211_131041.txt
+
+70. ROI: 4.7% | Rank 259 | johnrenn
+   Wallet: 0x68b5f1ac53c1f4157badfcc2e0f0bc1fdfcd2ca4
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_johnrenn_0x68b5f1_20260211_131045.txt
+
+71. ROI: 4.7% | Rank 260 | huntergrady
+   Wallet: 0xba3d36ba6c5973ae2f1f1b9f71dac6c2ead91ea6
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_huntergrady_0xba3d36_20260211_131049.txt
+
+72. ROI: 4.7% | Rank 262 | kristianq
+   Wallet: 0x51aaa53419364753ca27310a367b4b7ba650950c
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_kristianq_0x51aaa5_20260211_131058.txt
+
+73. ROI: 4.7% | Rank 263 | birdieconseq
+   Wallet: 0x86c3547c53a1c2bacf739642f985ba911c5b3f9d
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_birdieconseq_0x86c354_20260211_131102.txt
+
+74. ROI: 4.7% | Rank 265 | linneaharu
+   Wallet: 0x43744d237850e9728e80edad79dd1d77de1df083
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_linneaharu_0x43744d_20260211_131114.txt
+
+75. ROI: 4.7% | Rank 267 | zulaexplic
+   Wallet: 0x9b797ed091a350cf9e12c085b4364c7b1984d811
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_zulaexplic_0x9b797e_20260211_131129.txt
+
+76. ROI: 4.7% | Rank 268 | billyexercitati
+   Wallet: 0x5a43beae49f6d23a56a9c603f6440e78f08e24c4
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_billyexercitati_0x5a43be_20260211_131133.txt
+
+77. ROI: 4.7% | Rank 269 | Edgars
+   Wallet: 0xeef196d8eb40956a25ee197957edbf9412dc6c6b
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_Edgars_0xeef196_20260211_131137.txt
+
+78. ROI: 4.7% | Rank 273 | lennyetchljt
+   Wallet: 0xcedfee3dad72234eedff51eecf609eb1b84b2824
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_lennyetchljt_0xcedfee_20260211_131151.txt
+
+79. ROI: 4.7% | Rank 274 | eldredre
+   Wallet: 0x3693926de06861295758d785b7aa3d651bd6d64b
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_eldredre_0x369392_20260211_131155.txt
+
+80. ROI: 4.7% | Rank 280 | chesleymill
+   Wallet: 0x69d1cf976dcbd2e02f9bccf7f3807e707b3bf603
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_chesleymill_0x69d1cf_20260211_131217.txt
+
+81. ROI: 4.7% | Rank 282 | haileyauts
+   Wallet: 0xab5c02035af9898245c4ffe436a11606d49cfe7f
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_haileyauts_0xab5c02_20260211_131224.txt
+
+82. ROI: 4.7% | Rank 283 | Gwynned
+   Wallet: 0xd2f7f3d5b5319da6ef0fe250b760c6259d6a5c4c
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_Gwynned_0xd2f7f3_20260211_131229.txt
+
+83. ROI: 4.7% | Rank 285 | MagdaStefan
+   Wallet: 0x6644f52f1dee4a74bc942af816aa380c4da95e73
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_MagdaStefan_0x6644f5_20260211_131239.txt
+
+84. ROI: 4.7% | Rank 286 | ocxrt
+   Wallet: 0x17c84fe70a8ed5f24bfae8914d757f23577f9b0f
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_ocxrt_0x17c84f_20260211_131244.txt
+
+85. ROI: 4.7% | Rank 288 | lmts
+   Wallet: 0x0b7d49143278f0837c4ccd71d497a73d247521b1
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 5W/1L | Win Rate: 83.3%
+   Market Intervals: Avg 30.7h | Median 19.3h | P90 68.4h | P95 68.4h
+   Detailed Log: backtest_rows_lmts_0x0b7d49_20260211_131254.txt
+
+86. ROI: 4.7% | Rank 289 | carsonvolkma
+   Wallet: 0x444b119e3940df3c2d2a3983280da6328478325a
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_carsonvolkma_0x444b11_20260211_131258.txt
+
+87. ROI: 4.7% | Rank 290 | Sadie888
+   Wallet: 0xa40833f811eaa0062a99d4e1d2ac4f419d304984
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_Sadie888_0xa40833_20260211_131308.txt
+
+88. ROI: 4.7% | Rank 293 | sallietho
+   Wallet: 0x6aa3976297cbd7a68ca434493e4e53e0233fcb44
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_sallietho_0x6aa397_20260211_131322.txt
+
+89. ROI: 4.7% | Rank 294 | Jeremiahsdg
+   Wallet: 0xae7abe618ad92c12ae242b32c307face198b0acf
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 4W/0L | Win Rate: 80.0%
+   Detailed Log: backtest_rows_Jeremiahsdg_0xae7abe_20260211_131326.txt
+
+90. ROI: 4.7% | Rank 296 | reganbins
+   Wallet: 0xdb6d043cf28748a3b9b8fbea227ed48394674332
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_reganbins_0xdb6d04_20260211_131336.txt
+
+91. ROI: 4.7% | Rank 298 | claredolore
+   Wallet: 0x33ca1a1dc3a956e140ce2ad33c7b40c52976312f
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_claredolore_0x33ca1a_20260211_131345.txt
+
+92. ROI: 4.7% | Rank 300 | odessaautdh
+   Wallet: 0x305f838a91b55c41ad23df947e5f0fa46f8d6b0b
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_odessaautdh_0x305f83_20260211_131351.txt
+
+93. ROI: 4.7% | Rank 301 | 0x80c5a8bC969F72f2af1076FaA30E2F5cc52567D1-1770303897238
+   Wallet: 0x80c5a8bc969f72f2af1076faa30e2f5cc52567d1
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_0x80c5a8bC969F72f2af1076FaA30E2F5cc52567D1-1770303897238_0x80c5a8_20260211_131357.txt
+
+94. ROI: 4.7% | Rank 302 | bradleyn
+   Wallet: 0x2aeafe841d063d8b74b62ef8ddd6de4c9d5472e6
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_bradleyn_0x2aeafe_20260211_131403.txt
+
+95. ROI: 4.7% | Rank 303 | lxpc4
+   Wallet: 0x928f4606a5da74fc160ea3abf03eb8e289c7de3d
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 3W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_lxpc4_0x928f46_20260211_131409.txt
+
+96. ROI: 4.7% | Rank 304 | adriann
+   Wallet: 0xabeec0925e0b0eadc1e4b7e8ec890e9bc2965ace
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_adriann_0xabeec0_20260211_131414.txt
+
+97. ROI: 4.7% | Rank 305 | fcsdses
+   Wallet: 0x41a3d2933366cc530f64a463d80ed0c0a943126e
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_fcsdses_0x41a3d2_20260211_131419.txt
+
+98. ROI: 4.7% | Rank 306 | zoiegutma
+   Wallet: 0x2ce79e4379afb26aef6ae9f4568a0912dfe29c0f
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_zoiegutma_0x2ce79e_20260211_131425.txt
+
+99. ROI: 4.7% | Rank 308 | daniellefee
+   Wallet: 0x3cba943359d6cf806f9f3d9e62d7c56c7df4ae9d
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_daniellefee_0x3cba94_20260211_131439.txt
+
+100. ROI: 4.7% | Rank 310 | velmamedhurs
+   Wallet: 0x7c573060210630e6d946afef6e01461a901b9fdb
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_velmamedhurs_0x7c5730_20260211_131455.txt
+
+101. ROI: 4.7% | Rank 313 | asasf324
+   Wallet: 0x345ffe16a44ec06376e1fbcab7aa40870e1e5301
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 4W/1L | Win Rate: 80.0%
+   Market Intervals: Avg 625.5h | Median 625.5h | P90 625.5h | P95 625.5h
+   Detailed Log: backtest_rows_asasf324_0x345ffe_20260211_131508.txt
+
+102. ROI: 4.7% | Rank 314 | wxfsdg
+   Wallet: 0xe3a9084e3a2c7fe45683ae4627a1f845f1e8e996
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_wxfsdg_0xe3a908_20260211_131513.txt
+
+103. ROI: 4.7% | Rank 315 | 0xb5875bEAd2321855aB0014E678b0D684bc2572f5-1770707549447
+   Wallet: 0xb5875bead2321855ab0014e678b0d684bc2572f5
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_0xb5875bEAd2321855aB0014E678b0D684bc2572f5-1770707549447_0xb5875b_20260211_131519.txt
+
+104. ROI: 4.7% | Rank 316 | tobylabad
+   Wallet: 0xc4fd337c0987eaced062413d0527d202724c61db
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_tobylabad_0xc4fd33_20260211_131524.txt
+
+105. ROI: 4.7% | Rank 317 | sdcsdfe
+   Wallet: 0xf6f36cf951e869a467a46d5c8650b112aa34a7e5
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 4W/0L | Win Rate: 100.0%
+   Market Intervals: Avg 481.8h | Median 481.8h | P90 481.8h | P95 481.8h
+   Detailed Log: backtest_rows_sdcsdfe_0xf6f36c_20260211_131530.txt
+
+106. ROI: 4.7% | Rank 319 | leon217ino
+   Wallet: 0xa6a0fe72b01d8a5ec5b25c3761e1b3e12ec8edc9
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_leon217ino_0xa6a0fe_20260211_131537.txt
+
+107. ROI: 4.7% | Rank 321 | arnoldeost
+   Wallet: 0x17f08dbb51291d09437078192dd5eae6806992f2
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_arnoldeost_0x17f08d_20260211_131547.txt
+
+108. ROI: 4.7% | Rank 322 | kdent
+   Wallet: 0x15cac27f064d443d5fd2e0bbd8171c70cc63cfcd
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_kdent_0x15cac2_20260211_131553.txt
+
+109. ROI: 4.7% | Rank 323 | demarcusutsp
+   Wallet: 0x8449d2e174e9ccab12d8cc4924fceda30548a248
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_demarcusutsp_0x8449d2_20260211_131600.txt
+
+110. ROI: 4.7% | Rank 324 | vivianre
+   Wallet: 0xda3d5e5f3da6fee97b00e8fedf8c7ead86e9b97f
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_vivianre_0xda3d5e_20260211_131611.txt
+
+111. ROI: 4.7% | Rank 325 | tj20t
+   Wallet: 0xb161b7537814f188e43eb177883ee64d43d38bd6
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_tj20t_0xb161b7_20260211_131621.txt
+
+112. ROI: 4.7% | Rank 327 | otiliaferry
+   Wallet: 0xbbdde201abdf97dadbbb69b43553c231c7363f12
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_otiliaferry_0xbbdde2_20260211_131634.txt
+
+113. ROI: 4.7% | Rank 328 | pietrodare
+   Wallet: 0xe7988131211017e22deb26c30b46c7b5af48b35a
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_pietrodare_0xe79881_20260211_131639.txt
+
+114. ROI: 4.7% | Rank 331 | keltoncu
+   Wallet: 0xe599f8693383e27cc72418a227b80f473ea4a511
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_keltoncu_0xe599f8_20260211_131656.txt
+
+115. ROI: 4.7% | Rank 334 | hassanschu
+   Wallet: 0x8d55de75c8cef9ebb27c660e8d8502b5d2c6c3ea
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_hassanschu_0x8d55de_20260211_131735.txt
+
+116. ROI: 4.7% | Rank 335 | santavolu
+   Wallet: 0x35c48721839ce1d3b5504a3c263dfab46e4835ca
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_santavolu_0x35c487_20260211_131739.txt
+
+117. ROI: 4.7% | Rank 337 | milobrow
+   Wallet: 0xe011a913466e3341ec0d39c8433b6bdb47b30ee2
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_milobrow_0xe011a9_20260211_131749.txt
+
+118. ROI: 4.7% | Rank 338 | thundermontague
+   Wallet: 0x56d1bc094dd82965103eb4b9b22f69ff06316874
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_thundermontague_0x56d1bc_20260211_131754.txt
+
+119. ROI: 4.7% | Rank 339 | bradyaltenw
+   Wallet: 0xca60ee1e5ec97359c024fa78903ae76dcf5e2ade
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_bradyaltenw_0xca60ee_20260211_131759.txt
+
+120. ROI: 4.7% | Rank 340 | emilschn
+   Wallet: 0x4cd636b9a19ba4625e5f8919d4acb52c1f877780
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_emilschn_0x4cd636_20260211_131804.txt
+
+121. ROI: 4.7% | Rank 341 | pamelahan
+   Wallet: 0x55ac58f67dab126c1913269374bf1d80d638e841
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_pamelahan_0x55ac58_20260211_131809.txt
+
+122. ROI: 4.7% | Rank 342 | waltonhe
+   Wallet: 0x085833063c412390c5bb1532334d3180d85c18b9
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_waltonhe_0x085833_20260211_131814.txt
+
+123. ROI: 4.7% | Rank 346 | StreamDonna
+   Wallet: 0xe061314bd345975f3a8368de9d2fbfa84e58e248
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_StreamDonna_0xe06131_20260211_131832.txt
+
+124. ROI: 4.7% | Rank 347 | Questa
+   Wallet: 0x07251175378f6feccd07fd4536f77a098436431b
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_Questa_0x072511_20260211_131836.txt
+
+125. ROI: 4.7% | Rank 348 | pabloquiex
+   Wallet: 0x0cf307bcaf38659a636d7a1b1fa25839d9ba51d5
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_pabloquiex_0x0cf307_20260211_131841.txt
+
+126. ROI: 4.7% | Rank 349 | aqu
+   Wallet: 0xb9b81e3a59c385fb55ce36ed96ad4098a44a852c
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_aqu_0xb9b81e_20260211_131846.txt
+
+127. ROI: 4.7% | Rank 350 | allancas
+   Wallet: 0x6332e27b988567197ad2383a06185004840de090
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_allancas_0x6332e2_20260211_131852.txt
+
+128. ROI: 4.7% | Rank 353 | ardenipsamtq
+   Wallet: 0xf1f4f6287886dca085c99d51f25dc7526ab0bc5a
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_ardenipsamtq_0xf1f4f6_20260211_131910.txt
+
+129. ROI: 4.7% | Rank 354 | BrianaFletcher
+   Wallet: 0xaa603b05ef9952288beac6aae7bb5599c544d8a2
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_BrianaFletcher_0xaa603b_20260211_131914.txt
+
+130. ROI: 4.7% | Rank 355 | shyanndanie
+   Wallet: 0x89cd703bdb8679ef804b35296873707a330d9576
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_shyanndanie_0x89cd70_20260211_131919.txt
+
+131. ROI: 4.7% | Rank 356 | kaliquiac
+   Wallet: 0x33093b91d586907b4b96e5f58f758e3e7f223df1
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_kaliquiac_0x33093b_20260211_131924.txt
+
+132. ROI: 4.7% | Rank 356 | edwardassum
+   Wallet: 0x36f34f6844452cfe1e8ebcf4e387c807d288010f
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_edwardassum_0x36f34f_20260211_131929.txt
+
+133. ROI: 4.7% | Rank 359 | deandolorat
+   Wallet: 0x99aef149cda5674657b3cc51b395c50ae5ce045e
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_deandolorat_0x99aef1_20260211_131938.txt
+
+134. ROI: 4.7% | Rank 360 | Edanaaf
+   Wallet: 0x80a4b3de8af3d32366d5d07c0b2d59f08b9deea8
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_Edanaaf_0x80a4b3_20260211_131944.txt
+
+135. ROI: 4.7% | Rank 363 | bradharr
+   Wallet: 0xa8d9693848430f66f4755c312c2fe35b351c4bd6
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_bradharr_0xa8d969_20260211_131955.txt
+
+136. ROI: 4.7% | Rank 365 | acdsdv
+   Wallet: 0xfd88ebb26e2c9891b04f383d5ba6c7d19ffead6b
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_acdsdv_0xfd88eb_20260211_132022.txt
+
+137. ROI: 4.7% | Rank 368 | klydfd
+   Wallet: 0xf4c9ef400bd5184704a0a993c40d71c666cea61b
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 4W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_klydfd_0xf4c9ef_20260211_132038.txt
+
+138. ROI: 4.7% | Rank 369 | jeraldsin
+   Wallet: 0xc8c33b00ec64c9df8026142a6a8d81574dc4d44c
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_jeraldsin_0xc8c33b_20260211_132042.txt
+
+139. ROI: 4.7% | Rank 371 | zoelacey
+   Wallet: 0xe3b6c7556c0f60cce27dd8b5c059bed8a1b58446
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_zoelacey_0xe3b6c7_20260211_132053.txt
+
+140. ROI: 4.7% | Rank 372 | laruelauda
+   Wallet: 0xfe279bdb3d918116c622ff11e9f35851ad420b2b
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_laruelauda_0xfe279b_20260211_132058.txt
+
+141. ROI: 4.7% | Rank 374 | alisonutt
+   Wallet: 0xd74f4369784b68df125fac25115afce05f17cf6b
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_alisonutt_0xd74f43_20260211_132109.txt
+
+142. ROI: 4.7% | Rank 375 | rvwdsf
+   Wallet: 0xb9e1253d50c681ff6300de9ab9eab6a6966a54de
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_rvwdsf_0xb9e125_20260211_132113.txt
+
+143. ROI: 4.7% | Rank 379 | brannonmorar
+   Wallet: 0x281ed5a3640a473618cc3b05b098818fad0c3026
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_brannonmorar_0x281ed5_20260211_132129.txt
+
+144. ROI: 4.7% | Rank 380 | stephoncon
+   Wallet: 0xabc17c09392e667963412198fc1f0b1e61eb7049
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_stephoncon_0xabc17c_20260211_132133.txt
+
+145. ROI: 4.7% | Rank 381 | eleazarvolup
+   Wallet: 0x8a3b1551deda941237ed89017db0f9afbcde9e4c
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_eleazarvolup_0x8a3b15_20260211_132138.txt
+
+146. ROI: 4.7% | Rank 382 | washingtonshana
+   Wallet: 0x21c42e2db0561d8f008546483a8bd61b63ad8c20
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_washingtonshana_0x21c42e_20260211_132143.txt
+
+147. ROI: 4.7% | Rank 383 | rolandovol
+   Wallet: 0x92aeabb8eb1cd4609e1d805618c4a52970f9e734
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_rolandovol_0x92aeab_20260211_132149.txt
+
+148. ROI: 4.7% | Rank 384 | Admirablea
+   Wallet: 0x53ee6e517545be9e8d73f9ab27bdf7148ab46b15
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_Admirablea_0x53ee6e_20260211_132154.txt
+
+149. ROI: 4.7% | Rank 386 | alannabe
+   Wallet: 0x0bafcf32e4e7a566301137048cda940966961a75
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_alannabe_0x0bafcf_20260211_132201.txt
+
+150. ROI: 4.7% | Rank 389 | kimeve
+   Wallet: 0x108699c413a79fa6912f6bd937f549675357bd2b
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_kimeve_0x108699_20260211_132228.txt
+
+151. ROI: 4.7% | Rank 391 | bettestehrh
+   Wallet: 0xcce964ef09a5c1984b2ab0a1b40490c49ff1bb58
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_bettestehrh_0xcce964_20260211_132241.txt
+
+152. ROI: 4.7% | Rank 392 | kaylinn
+   Wallet: 0xf2458f8e7a5765335c987480409a59da8f703af3
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_kaylinn_0xf2458f_20260211_132247.txt
+
+153. ROI: 4.7% | Rank 393 | beaudebi
+   Wallet: 0x80266068c38c6e39c6a0b3fc4a728505e358163a
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_beaudebi_0x802660_20260211_132253.txt
+
+154. ROI: 4.7% | Rank 395 | estaquibmzbr
+   Wallet: 0xbb21b23641f3a6864dac2efc3d764d4e036914cf
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_estaquibmzbr_0xbb21b2_20260211_132308.txt
+
+155. ROI: 4.7% | Rank 396 | daniellalemk
+   Wallet: 0xba2b8bf99fd0832209e357b5c3d50a701473ea2f
+   Total PNL: $9.40 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 100.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_daniellalemk_0xba2b8b_20260211_132314.txt
+
+156. ROI: 0.0% | Rank 16 | medaemme
+   Wallet: 0x7df07dcdf63d1f4f38e583ecbf8a3ff8a243c14f
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_medaemme_0x7df07d_20260211_124513.txt
+
+157. ROI: 0.0% | Rank 11 | 0xf705fa045201391d9632b7f3cde06a5e24453ca7
+   Wallet: 0xf705fa045201391d9632b7f3cde06a5e24453ca7
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 3W/0L (10W/0L ongoing) | Win Rate: 100.0%
+   Detailed Log: backtest_rows_0xf705fa045201391d9632b7f3cde06a5e24453ca7_0xf705fa_20260211_124452.txt
+
+158. ROI: 0.0% | Rank 18 | JemimaPerry
+   Wallet: 0x58b3a2d157f7ce32429b61121fbbfcc3dfb5be97
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_JemimaPerry_0x58b3a2_20260211_124525.txt
+
+159. ROI: 0.0% | Rank 21 | KarenaFlourishing
+   Wallet: 0x2c4bad2680956e6acdd5a19c6e475b5aae2cb6d1
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_KarenaFlourishing_0x2c4bad_20260211_124537.txt
+
+160. ROI: 0.0% | Rank 30 | anitamacgyve
+   Wallet: 0x8784805dd44209ba3d7571040c93e90e32830dd2
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_anitamacgyve_0x878480_20260211_124655.txt
+
+161. ROI: 0.0% | Rank 32 | atoddf
+   Wallet: 0x260d5c353f70c6169510d96e462da9b86ddd36c1
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_atoddf_0x260d5c_20260211_124707.txt
+
+162. ROI: 0.0% | Rank 33 | annamaes
+   Wallet: 0x6a74966eb535ffe204c2bb04f0a8ab5dc45b4ae1
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_annamaes_0x6a7496_20260211_124710.txt
+
+163. ROI: 0.0% | Rank 36 | znxn
+   Wallet: 0x220fa03292df2896c17cf9dd31141be5f5706829
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_znxn_0x220fa0_20260211_124721.txt
+
+164. ROI: 0.0% | Rank 37 | DFV2
+   Wallet: 0x4f315c1f2fcfbcbccc31fa28ae086babf309efa3
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L (10W/0L ongoing) | Win Rate: 100.0%
+   Detailed Log: backtest_rows_DFV2_0x4f315c_20260211_124725.txt
+
+165. ROI: 0.0% | Rank 38 | 28298
+   Wallet: 0x7f3ae1c4a021476f2a508c8e2f829da56837e4d2
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_28298_0x7f3ae1_20260211_124729.txt
+
+166. ROI: 0.0% | Rank 50 | taureanjoh
+   Wallet: 0x533f2df04ff5ac063e6f089ecdaf93e68ad84861
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_taureanjoh_0x533f2d_20260211_124909.txt
+
+167. ROI: 0.0% | Rank 60 | shaniyav
+   Wallet: 0x58a9e702bbe408abaf7dbc4120944c871846e596
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_shaniyav_0x58a9e7_20260211_124956.txt
+
+168. ROI: 0.0% | Rank 61 | hermannvolk
+   Wallet: 0x9bd1403bc74cf28712406578874a886f479c1fa4
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_hermannvolk_0x9bd140_20260211_125001.txt
+
+169. ROI: 0.0% | Rank 109 | laynerunteki
+   Wallet: 0x11e32342056f70382182d074c4fbed77d471c2a9
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_laynerunteki_0x11e323_20260211_125602.txt
+
+170. ROI: 0.0% | Rank 110 | 0x636488c7Be8B67E7040aFb195A7030971ff25f71-1770547692274
+   Wallet: 0x636488c7be8b67e7040afb195a7030971ff25f71
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_0x636488c7Be8B67E7040aFb195A7030971ff25f71-1770547692274_0x636488_20260211_125607.txt
+
+171. ROI: 0.0% | Rank 111 | joanwillmsoz
+   Wallet: 0x059cabe81f05f1340fd32c2b983a47cd0ef99439
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_joanwillmsoz_0x059cab_20260211_125613.txt
+
+172. ROI: 0.0% | Rank 112 | Waltont
+   Wallet: 0x4ac64585a4688d26250a5444a8753be90325fcf2
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 4W/1L | Win Rate: 80.0%
+   Market Intervals: Avg 464.9h | Median 464.9h | P90 464.9h | P95 464.9h
+   Detailed Log: backtest_rows_Waltont_0x4ac645_20260211_125619.txt
+
+173. ROI: 0.0% | Rank 117 | SchrodingerBet
+   Wallet: 0x5a1cd342c117a4edb1e283a306ccfd60a3d4970a
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 2W/0L (1W/0L ongoing) | Win Rate: 100.0%
+   Detailed Log: backtest_rows_SchrodingerBet_0x5a1cd3_20260211_125651.txt
+
+174. ROI: 0.0% | Rank 118 | 0x34e21c742DC49a325d695EC300D7EcD61F63F139-1770355570225
+   Wallet: 0x34e21c742dc49a325d695ec300d7ecd61f63f139
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_0x34e21c742DC49a325d695EC300D7EcD61F63F139-1770355570225_0x34e21c_20260211_125655.txt
+
+175. ROI: 0.0% | Rank 120 | 0xA8dB19C81E100090ed76A54c1076Fd7fC6443bC5-1759849885107
+   Wallet: 0xa8db19c81e100090ed76a54c1076fd7fc6443bc5
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_0xA8dB19C81E100090ed76A54c1076Fd7fC6443bC5-1759849885107_0xa8db19_20260211_125704.txt
+
+176. ROI: 0.0% | Rank 123 | freddyorti
+   Wallet: 0x0550a3772ed01471722bf4cc1dffa5528a07ddd2
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_freddyorti_0x0550a3_20260211_125713.txt
+
+177. ROI: 0.0% | Rank 124 | brainrationei
+   Wallet: 0xbd0764671ee1c23bad526e965e6ed1a9d25b0327
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_brainrationei_0xbd0764_20260211_125719.txt
+
+178. ROI: 0.0% | Rank 126 | zoryskl
+   Wallet: 0xd40408daa6b53e9fcdca7846ca197f00f3096bb1
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_zoryskl_0xd40408_20260211_125743.txt
+
+179. ROI: 0.0% | Rank 130 | sadcxsdv
+   Wallet: 0x74f7678c1a3cf335113b443a3e0c7a810ccb4b9f
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 2W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_sadcxsdv_0x74f767_20260211_125824.txt
+
+180. ROI: 0.0% | Rank 127 | 0x0Ae49502214D903677022A2627f8cb27E7DBA659-1759856029089
+   Wallet: 0x0ae49502214d903677022a2627f8cb27e7dba659
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 48W/12L | Win Rate: 80.0%
+   Detailed Log: backtest_rows_0x0Ae49502214D903677022A2627f8cb27E7DBA659-1759856029089_0x0ae495_20260211_125800.txt
+
+181. ROI: 0.0% | Rank 136 | 0x902F41dbE18E06d74264BA62ea263EC1D45C0624-1770284525735
+   Wallet: 0x902f41dbe18e06d74264ba62ea263ec1d45c0624
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_0x902F41dbE18E06d74264BA62ea263EC1D45C0624-1770284525735_0x902f41_20260211_125921.txt
+
+182. ROI: 0.0% | Rank 150 | Armin-1Q
+   Wallet: 0x9564e90a1b86222cfde0cae901ea009f02ef3a32
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L (0W/1L ongoing) | Win Rate: 100.0%
+   Detailed Log: backtest_rows_Armin-1Q_0x9564e9_20260211_130114.txt
+
+183. ROI: 0.0% | Rank 155 | 0xF6271b154826b1E813e3840B8e456a7FE80eb7Da-1769571866449
+   Wallet: 0xf6271b154826b1e813e3840b8e456a7fe80eb7da
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Market Intervals: Avg 18.2h | Median 18.2h | P90 18.2h | P95 18.2h
+   Detailed Log: backtest_rows_0xF6271b154826b1E813e3840B8e456a7FE80eb7Da-1769571866449_0xf6271b_20260211_130141.txt
+
+184. ROI: 0.0% | Rank 156 | 0x286b8E24b9abB77EBDdFDd5e7df53bCa09C9daAf-1770288546047
+   Wallet: 0x286b8e24b9abb77ebddfdd5e7df53bca09c9daaf
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_0x286b8E24b9abB77EBDdFDd5e7df53bCa09C9daAf-1770288546047_0x286b8e_20260211_130147.txt
+
+185. ROI: 0.0% | Rank 187 | 0xd3AcB8a66466AE0353EeAafF085bD3124Ec6a220-1769661176995
+   Wallet: 0xd3acb8a66466ae0353eeaaff085bd3124ec6a220
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L (0W/1L ongoing) | Win Rate: 100.0%
+   Market Intervals: Avg 18.2h | Median 18.2h | P90 18.2h | P95 18.2h
+   Detailed Log: backtest_rows_0xd3AcB8a66466AE0353EeAafF085bD3124Ec6a220-1769661176995_0xd3acb8_20260211_130432.txt
+
+186. ROI: 0.0% | Rank 212 | lulu6623
+   Wallet: 0xff92c1b68756ce3488b8c8d74d008cc4cf568aec
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_lulu6623_0xff92c1_20260211_130638.txt
+
+187. ROI: 0.0% | Rank 216 | 223365
+   Wallet: 0xad936f9330efea7e49bdcffa642234694cd6519a
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_223365_0xad936f_20260211_130721.txt
+
+188. ROI: 0.0% | Rank 227 | tony663
+   Wallet: 0x9d8d8ae1a8f223686c308d0f108e2ce191f53e84
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_tony663_0x9d8d8a_20260211_130810.txt
+
+189. ROI: 0.0% | Rank 233 | 0x2A00a8b08a1373a8B64D47550d98058FFD501f5a-1770690763529
+   Wallet: 0x2a00a8b08a1373a8b64d47550d98058ffd501f5a
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_0x2A00a8b08a1373a8B64D47550d98058FFD501f5a-1770690763529_0x2a00a8_20260211_130843.txt
+
+190. ROI: 0.0% | Rank 236 | 0xD1A4368F7DD21DEE06eA7879D8fE9d7232E79095-1770289449660
+   Wallet: 0xd1a4368f7dd21dee06ea7879d8fe9d7232e79095
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_0xD1A4368F7DD21DEE06eA7879D8fE9d7232E79095-1770289449660_0xd1a436_20260211_130900.txt
+
+191. ROI: 0.0% | Rank 238 | 422223
+   Wallet: 0x87f53ce274c842e95e9f0da9c27bd6bbcecab930
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_422223_0x87f53c_20260211_130911.txt
+
+192. ROI: 0.0% | Rank 239 | ten3333
+   Wallet: 0xdc4ac90f40ecd284c2979306b55e3cfc47f6dfcb
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_ten3333_0xdc4ac9_20260211_130915.txt
+
+193. ROI: 0.0% | Rank 394 | 0xD5E1Db8e1d60ce721DDe7Aebb7B6b092B7307858-1769571865410
+   Wallet: 0xd5e1db8e1d60ce721dde7aebb7b6b092b7307858
+   Total PNL: $0.00 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L (0W/1L ongoing) | Win Rate: 100.0%
+   Market Intervals: Avg 21.0h | Median 21.0h | P90 21.0h | P95 21.0h
+   Detailed Log: backtest_rows_0xD5E1Db8e1d60ce721DDe7Aebb7B6b092B7307858-1769571865410_0xd5e1db_20260211_132301.txt
+
+194. ROI: -0.0% | Rank 138 | ascetic0x
+   Wallet: 0xfcbecc7e5186e88e03445b81f593685d62828f44
+   Total PNL: $-0.05 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 53.8%
+   Actual W/L: 13W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_ascetic0x_0xfcbecc_20260211_125946.txt
+
+195. ROI: -0.2% | Rank 39 | redvinny
+   Wallet: 0x56c9fbdeccf198f1f5ad95ace39b24f5f7fb0d9e
+   Total PNL: $-0.48 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 50.0%
+   Actual W/L: 8W/0L (10W/0L ongoing) | Win Rate: 100.0%
+   Detailed Log: backtest_rows_redvinny_0x56c9fb_20260211_124739.txt
+
+196. ROI: -0.7% | Rank 141 | 0xba264356d6fef08f23a44db4153d12d47f5
+   Wallet: 0xba264376d6fef08f23a44db4153d12d47f5f23c9
+   Total PNL: $-1.38 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 51W/4L (4W/0L ongoing) | Win Rate: 92.7%
+   Detailed Log: backtest_rows_0xba264356d6fef08f23a44db4153d12d47f5_0xba2643_20260211_130018.txt
+
+197. ROI: -2.5% | Rank 264 | 0x1f55526663a32D5599138ec02be138e537DCe9A4-1768601824177
+   Wallet: 0x1f55526663a32d5599138ec02be138e537dce9a4
+   Total PNL: $-5.10 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 1W/0L (9W/0L ongoing) | Win Rate: 100.0%
+   Detailed Log: backtest_rows_0x1f55526663a32D5599138ec02be138e537DCe9A4-1768601824177_0x1f5552_20260211_131109.txt
+
+198. ROI: -3.4% | Rank 388 | 0xa7ec2d5ce6c38557443a044e627d6ab
+   Wallet: 0xa7ec2d5ce6c38557443a044e627d6abd317279fb
+   Total PNL: $-6.69 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 35W/0L | Win Rate: 100.0%
+   Detailed Log: backtest_rows_0xa7ec2d5ce6c38557443a044e627d6ab_0xa7ec2d_20260211_132224.txt
+
+199. ROI: -5.1% | Rank 74 | Sharky6999
+   Wallet: 0x751a2b86cab503496efd325c8344e10159349ea1
+   Total PNL: $-10.13 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 6.6%
+   Actual W/L: 54W/0L (4W/0L ongoing) | Win Rate: 96.4%
+   Detailed Log: backtest_rows_Sharky6999_0x751a2b_20260211_125143.txt
+
+200. ROI: -5.9% | Rank 41 | WizestWizard
+   Wallet: 0x7c592216c70d0384c97d4b06ffe5318254f40c2c
+   Total PNL: $-11.78 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 0.0%
+   Actual W/L: 50W/1L (0W/1L ongoing) | Win Rate: 98.0%
+   Detailed Log: backtest_rows_WizestWizard_0x7c5922_20260211_124824.txt
+
+201. ROI: -22.4% | Rank 70 | exceeding
+   Wallet: 0xe5f85d076f0b1edd4ec89bfb95e123a9036a8d75
+   Total PNL: $-44.85 | Final Balance: $0.00
+   Positions: 0 | BT Win Rate: 18.2%
+   Actual W/L: 9W/1L | Win Rate: 90.0%
+   Detailed Log: backtest_rows_exceeding_0xe5f85d_20260211_125118.txt
+

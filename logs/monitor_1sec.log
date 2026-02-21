@@ -1,0 +1,27 @@
+2026-02-15 08:55:46 [INFO] Market monitor started | Output: logs/market_data.csv | Interval: 1s
+2026-02-15 08:55:46 [INFO] Fetching market: btc-updown-5m-1771142100
+2026-02-15 08:55:46 [INFO] HTTP Request: GET https://gamma-api.polymarket.com/markets?slug=btc-updown-5m-1771142100 "HTTP/1.1 200 OK"
+2026-02-15 08:55:46 [INFO] HTTP Request: GET https://clob.polymarket.com/book?token_id=113043890865180880568402947508842856934102494648317923031127741059595043217926 "HTTP/1.1 200 OK"
+2026-02-15 08:55:46 [INFO] HTTP Request: GET https://clob.polymarket.com/book?token_id=12804428411883831608804646409756377835029117416362256278341569855895487510816 "HTTP/1.1 200 OK"
+2026-02-15 08:55:46 [INFO] HTTP Request: GET https://min-api.cryptocompare.com/data/price?fsym=BTC&tsyms=USD "HTTP/1.1 200 OK"
+2026-02-15 08:55:46 [INFO] 📊 btc-updown-5m-1771142100 [ -46s→+254s] | UP: 0.0100(69)/0.9900(29) | DOWN: 0.0100(29)/0.9900(69) | Cost: 1.9800 | BTC: $70683.44
+2026-02-15 08:55:46 [INFO] Fetching market: btc-updown-5m-1771142400
+2026-02-15 08:55:46 [INFO] HTTP Request: GET https://gamma-api.polymarket.com/markets?slug=btc-updown-5m-1771142400 "HTTP/1.1 200 OK"
+2026-02-15 08:55:51 [INFO] HTTP Request: GET https://clob.polymarket.com/book?token_id=89369325079105078545570988399024298663572476540890388145546787878004913843629 "HTTP/1.1 200 OK"
+2026-02-15 08:56:01 [ERROR] Failed to fetch orderbook for 69980903940651611465: [Errno -5] No address associated with hostname
+2026-02-15 08:56:01 [WARNING] Failed to fetch orderbooks for btc-updown-5m-1771142400
+2026-02-15 08:56:01 [INFO] Fetching market: btc-updown-5m-1771142700
+2026-02-15 08:56:02 [INFO] HTTP Request: GET https://gamma-api.polymarket.com/markets?slug=btc-updown-5m-1771142700 "HTTP/1.1 200 OK"
+2026-02-15 08:56:02 [INFO] HTTP Request: GET https://clob.polymarket.com/book?token_id=7009914232011472391115003593480498200210145591165908320768538510869943165383 "HTTP/1.1 200 OK"
+2026-02-15 08:56:02 [INFO] HTTP Request: GET https://clob.polymarket.com/book?token_id=59448668810975201330734184898762272172201813490000079591864345298989004004570 "HTTP/1.1 200 OK"
+2026-02-15 08:56:02 [INFO] HTTP Request: GET https://min-api.cryptocompare.com/data/price?fsym=BTC&tsyms=USD "HTTP/1.1 200 OK"
+2026-02-15 08:56:02 [INFO] 📊 btc-updown-5m-1771142700 [+538s→+838s] | UP: 0.0100(35)/0.9900(35) | DOWN: 0.0100(35)/0.9900(35) | Cost: 1.9800 | BTC: $70709.31
+2026-02-15 08:56:02 [INFO] Sleeping 1s...
+2026-02-15 08:56:03 [INFO] Fetching market: btc-updown-5m-1771142100
+2026-02-15 08:56:03 [INFO] HTTP Request: GET https://gamma-api.polymarket.com/markets?slug=btc-updown-5m-1771142100 "HTTP/1.1 200 OK"
+2026-02-15 08:56:03 [INFO] HTTP Request: GET https://clob.polymarket.com/book?token_id=113043890865180880568402947508842856934102494648317923031127741059595043217926 "HTTP/1.1 200 OK"
+2026-02-15 08:56:03 [INFO] HTTP Request: GET https://clob.polymarket.com/book?token_id=12804428411883831608804646409756377835029117416362256278341569855895487510816 "HTTP/1.1 200 OK"
+2026-02-15 08:56:03 [INFO] HTTP Request: GET https://min-api.cryptocompare.com/data/price?fsym=BTC&tsyms=USD "HTTP/1.1 200 OK"
+2026-02-15 08:56:03 [INFO] 📊 btc-updown-5m-1771142100 [ -63s→+237s] | UP: 0.0100(71)/0.9900(28) | DOWN: 0.0100(28)/0.9900(71) | Cost: 1.9800 | BTC: $70709.31
+2026-02-15 08:56:03 [INFO] Fetching market: btc-updown-5m-1771142400
+2026-02-15 08:56:03 [INFO] HTTP Request: GET https://gamma-api.polymarket.com/markets?slug=btc-updown-5m-1771142400 "HTTP/1.1 200 OK"
